@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ticket Portal</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: url('Backround.png') no-repeat center center/cover;
+}
+
+/* LOGO */
+.logo {
+  display: block;
+  margin: 0 auto 20px auto;
+  width: 250px;
+  height: auto;
+  transform: translateY(-80px);
+}
+
+/* MAIN CARD */
+.container {
+  text-align: center;
+  background: white;
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  color: black;
+}
+
+/* TITLE */
+h1 {
+  margin-bottom: 30px;
+  font-size: 26px;
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  margin: 10px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  background: #ff1a1a;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #ffb347;
+  transform: scale(1.05);
+}
+
+/* CONTACT (NO BOX, BLACK TEXT, LOWER) */
+.contact {
+  margin-top: 60px; /* pushes it down */
+  text-align: center;
+  color: black;
+  font-size: 14px;
+}
+
+.contact a {
+  color: black;
+  text-decoration: none;
+}
+
+.contact p {
+  margin: 5px 0;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  body {
+    padding: 20px;
+  }
+
+  .logo {
+    width: 180px;
+    transform: translateY(-50px);
+  }
+
+  .container {
+    width: 100%;
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .btn {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+  }
+
+  .contact {
+    margin-top: 40px;
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 769px) {
+  .logo {
+    width: 300px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGO -->
+<img src="EIPL Logo.png" class="logo">
+
+<!-- MAIN BOX -->
+<div class="container">
+  <h1>Admin Help Desk (IT And General Queries)</h1>
+
+  <a href="https://cmms.dreamzcmms.com/cmmsv2/Incident/Index?CmpID=MjY0&lid=NTE3MDE=" class="btn">
+    Raise Ticket 
+  </a>
+
+  <a href="https://docs.google.com/document/d/1PMRNSIa7TeQkroHpWIw_CW97nzP69UN8/edit" class="btn">
+    Training Material
+  </a>
+</div>
+
+<!-- CONTACT -->
+<div class="contact">
+  <p><strong>For any queries, please contact</strong></p>
+  <p>Email ID: 
+    <a href="mailto:admin.dept@electromech-infra.com">
+     admin.dept@electromech-infra.com
+    </a>
+  </p>
+</div>
+
+</body>
+</html>
